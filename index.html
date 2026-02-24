@@ -107,6 +107,31 @@
 
     .header-actions { display: flex; align-items: center; gap: 10px; }
 
+    /* Donate button */
+    .donate-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(135deg, #003087, #009cde);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-family: 'Syne', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: opacity 0.2s, transform 0.2s, box-shadow 0.2s;
+      white-space: nowrap;
+      box-shadow: 0 2px 12px rgba(0,156,222,0.3);
+    }
+    .donate-btn:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 20px rgba(0,156,222,0.5);
+    }
+
     /* Search */
     .search-wrap {
       position: relative;
@@ -519,7 +544,10 @@
       <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
       <input type="text" id="searchInput" placeholder="Search…" oninput="handleSearch()" />
     </div>
-
+    <a class="donate-btn" href="https://www.paypal.com/ncp/payment/6GP796XGY5NDL" target="_blank" rel="noopener">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.067 8.478c.492.315.844.825.983 1.39.43 1.738-.957 3.42-2.82 3.754l-1.097.19c-.17.03-.29.186-.267.358l.52 3.81c.02.15-.09.29-.242.29h-2.17a.27.27 0 0 1-.267-.23l-.54-3.958a.267.267 0 0 0-.264-.23H12.22a.267.267 0 0 0-.265.23l-.54 3.957a.27.27 0 0 1-.267.231H8.98a.245.245 0 0 1-.242-.29L10.4 7.01a.267.267 0 0 1 .265-.23h5.847c1.44 0 2.77.626 3.555 1.698z"/><path d="M7.6 4h5.847c1.78 0 3.29.87 3.98 2.217C17.04 4.87 15.53 4 13.75 4H7.9a.267.267 0 0 0-.265.23L6 16.99a.245.245 0 0 0 .242.29h2.17c.133 0 .246-.096.265-.23l.556-4.072a.267.267 0 0 1 .265-.23h1.683c.134 0 .247.097.265.23l.54 3.958c.018.134.131.23.265.23h2.17a.245.245 0 0 0 .242-.29l-.52-3.81a.267.267 0 0 1 .267-.358l1.097-.19c1.863-.334 3.25-2.016 2.82-3.754-.14-.565-.491-1.075-.983-1.39C16.64 6.498 15.307 6 13.75 6H7.9a.267.267 0 0 0-.265.23L7.6 4z" opacity=".5"/></svg>
+      Donate
+    </a>
   </div>
 </header>
 
@@ -850,6 +878,27 @@
   </div>
 
 </main>
+
+<!-- DONATION SECTION -->
+<div id="donate" style="position:relative; z-index:1; text-align:center; padding: 60px 2rem; background: linear-gradient(180deg, transparent 0%, rgba(0,229,255,0.03) 50%, transparent 100%);">
+  <div style="max-width:560px; margin:0 auto; border:1px solid var(--border); border-radius:16px; padding:40px; background:var(--surface); box-shadow: 0 0 40px rgba(0,229,255,0.07);">
+    <div style="font-size:2rem; margin-bottom:12px;">☕</div>
+    <h2 style="font-family:'Space Mono',monospace; font-size:1.1rem; color:var(--accent); margin-bottom:10px; font-weight:400; letter-spacing:-0.5px;">Support This Guide</h2>
+    <p style="color:var(--muted); font-size:0.92rem; line-height:1.7; margin-bottom:28px;">
+      This guide is free and community-driven. If it's helped you stay safer online, consider buying me a coffee — it helps keep the content updated and the lights on.
+    </p>
+    <a href="https://www.paypal.com/ncp/payment/6GP796XGY5NDL" target="_blank" rel="noopener"
+       style="display:inline-flex; align-items:center; gap:10px; background:linear-gradient(135deg,#003087,#009cde); color:#fff; text-decoration:none; border-radius:10px; padding:14px 32px; font-size:1rem; font-weight:600; transition:opacity 0.2s, transform 0.2s, box-shadow 0.2s; box-shadow:0 4px 20px rgba(0,156,222,0.35);"
+       onmouseover="this.style.opacity='0.9';this.style.transform='translateY(-2px)';this.style.boxShadow='0 6px 28px rgba(0,156,222,0.5)'"
+       onmouseout="this.style.opacity='1';this.style.transform='translateY(0)';this.style.boxShadow='0 4px 20px rgba(0,156,222,0.35)'">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.254-.93 4.778-4.005 7.201-9.138 7.201h-2.19a.563.563 0 0 0-.556.479l-1.187 7.527h-.506l-.24 1.516a.56.56 0 0 0 .554.647h3.882c.46 0 .85-.334.922-.788.06-.26.76-4.852.816-5.09a.932.932 0 0 1 .923-.788h.58c3.76 0 6.705-1.528 7.565-5.946.36-1.847.174-3.388-.777-4.471z"/>
+      </svg>
+      Donate via PayPal
+    </a>
+    <p style="color:var(--muted); font-size:0.75rem; margin-top:16px; opacity:0.7;">Every contribution, big or small, is appreciated 🙏</p>
+  </div>
+</div>
 
 <!-- FOOTER -->
 <footer>
